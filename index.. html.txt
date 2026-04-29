@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر إيهاب</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:'Cairo', sans-serif;
+background: radial-gradient(circle at top,#111,#000);
+color:#fff;
+}
+
+/* الهيدر */
+header{
+text-align:center;
+padding:30px;
+background:linear-gradient(90deg,#000,#111,#000);
+border-bottom:2px solid gold;
+}
+
+header h1{
+font-size:40px;
+color:gold;
+text-shadow:0 0 15px gold;
+margin:0;
+}
+
+/* القائمة */
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:10px 20px;
+border:1px solid gold;
+border-radius:10px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:gold;
+color:black;
+box-shadow:0 0 15px gold;
+}
+
+/* الأقسام */
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+.card{
+background:#111;
+border:1px solid gold;
+padding:20px;
+margin:20px auto;
+width:80%;
+border-radius:15px;
+box-shadow:0 0 10px rgba(255,215,0,0.3);
+}
+
+/* زر واتساب */
+.whatsapp{
+display:inline-block;
+margin-top:20px;
+padding:15px 25px;
+background:green;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.whatsapp:hover{
+background:#00c853;
+box-shadow:0 0 15px green;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>متجر إيهاب</h1>
+<p>أفضل متجر خدمات رقمية فخم</p>
+</header>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#services">الخدمات</a>
+<a href="#contact">التواصل</a>
+</nav>
+
+<section id="home">
+<div class="card">
+<h2>مرحباً بك 👋</h2>
+<p>هذا متجر إيهاب يقدم خدمات رقمية احترافية وفخمة</p>
+</div>
+</section>
+
+<section id="services">
+<div class="card">
+<h2>الخدمات</h2>
+<p>
+- زيادة متابعين<br>
+- شحن ألعاب<br>
+- توثيق حسابات<br>
+- فك حسابات<br>
+- أرقام وهمية
+</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="card">
+<h2>التواصل</h2>
+<p>للطلب والتواصل المباشر عبر واتساب</p>
+
+<a class="whatsapp" href="https://wa.me/734289491" target="_blank">
+📲 تواصل واتساب
+</a>
+
+</div>
+</section>
+
+</body>
+</html>
